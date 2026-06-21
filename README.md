@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there! I'm Clinton Mwangi 👋
 
-<!--
-**mwangi-clinton/mwangi-clinton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Machine Learning Researcher & Computer Vision Engineer
+I am passionate about leveraging artificial intelligence, computer vision, and deep learning architectures to build impactful, real-world solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 💼 **Current Role:** Machine Learning Researcher at **DSAIL Lab**
+- 🔭 **Project Focus:** Computer Vision for healthcare solutions, model optimization, and edge deployment
+- 🌱 **Learning & Growth:** Constantly exploring advanced deep learning techniques, novel CV frameworks, and innovative engineering skills
+- 💬 **Ask me about:** Human Pose Estimation (HPE), model optimization, knowledge distillation, edge AI.
+
+
+
+
+### 📬 How to Reach Me
+
+I am always open to discussing research collaborations, open-source ideas, or interesting engineering problems!
+
+- 📧 **Email:** [clinton.mwangi@dkut.ac.ke](mailto:your-email@example.com) 
+- 💼 **LinkedIn:** [linkedin.com/in/clinton-kuya](https://www.linkedin.com/in/clinton-kuya-474b43153/) 
+
+- 🌐 **Lab Github:** [DSAIL-Lab](https://mwangi-clinton.github.io/)
+
+- 🌐 **My Portfolio:** [Clinton Mwangi](https://github.com/DeKUT-DSAIL)
+
+---
+
+<p align="center">
+  <i>"Driven by curiosity, fueled by data, and focused on making healthcare accessible through technology."</i>
+</p>
