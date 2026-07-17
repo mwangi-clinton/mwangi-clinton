@@ -19,7 +19,6 @@ I am passionate about leveraging artificial intelligence, computer vision, and d
 
 I am always open to discussing research collaborations, open-source ideas, or interesting engineering problems!
 
-- 📧 **Email:** [clinton.mwangi@dkut.ac.ke](mailto:your-email@example.com) 
 - 💼 **LinkedIn:** [linkedin.com/in/clinton-kuya](https://www.linkedin.com/in/clinton-kuya-474b43153/) 
 
 - 🌐 **Lab Github:** [DSAIL-Lab](https://mwangi-clinton.github.io/)
